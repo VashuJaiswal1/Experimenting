@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Credentis | Premium Career & Talent Advisory</title>
+    
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                // strict adherence to the Executive Talent Framework brand colors
+                "primary": "#0A192F",          // Deep Navy (Authoritative Foundation)
+                "secondary": "#333333",        // Charcoal (Secondary text & structural elements)
+                "accent-gold": "#C5A059",     // Metallic Gold (Premium Sparingly Used Accent)
+                "surface": "#FFFFFF",          // Level 0 Base
+                "surface-container-low": "#F8F9FA", // Level 1 Cards/Containers
+                "surface-container-high": "#E5E7EB", // Low-contrast outlines / borders
+                "on-surface": "#191c1d",
+                "background": "#FFFFFF"
+              },
+              "borderRadius": {
+                "DEFAULT": "0.25rem",          // Soft 4px radius for Buttons, Fields, Images
+                "lg": "0.5rem"                 // 8px radius for Large Content Cards
+              },
+              "spacing": {
+                "gutter": "32px",
+                "container-max": "1280px",
+                "margin-desktop": "64px",
+                "margin-mobile": "20px",
+                "stack-sm": "16px",
+                "stack-md": "32px",
+                "stack-lg": "64px"
+              },
+              "fontFamily": {
+                "heading": ["\"Source Serif 4\"", "serif"],
+                "body": ["\"Hanken Grotesk\"", "sans-serif"]
+              }
+            },
+          },
+        }
+    </script>
+    
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #FFFFFF;
+            color: #333333;
+            font-family: 'Hanken Grotesk', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+        /* Soft Tonal Layers & Low-Contrast Outlines */
+        .premium-card {
+            background-color: #F8F9FA;
+            border: 1px solid #E5E7EB;
+            border-radius: 0.5rem; /* 8px for large content cards */
+            transition: all 0.3s ease;
+        }
+        .premium-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0px 12px 30px rgba(10, 25, 47, 0.08); /* Level 2 Hover Depth */
+        }
+        .nav-underline-active {
+            position: relative;
+        }
+        .nav-underline-active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #C5A059;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden antialiased">
+
+<header class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-surface-container-high h-20 flex items-center justify-between px-5 md:px-16">
+    <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+        <h1 class="font-heading text-2xl font-bold tracking-tight text-primary">Credentis</h1>
+    </div>
+    <nav class="hidden md:flex items-center gap-8">
+        <a href="#" class="font-body text-sm font-medium text-primary nav-underline-active">Home</a>
+        <a href="#" class="font-body text-sm font-medium text-secondary hover:text-primary transition-colors">Services</a>
+        <a href="#" class="font-body text-sm font-medium text-secondary hover:text-primary transition-colors">Industries</a>
+        <a href="#" class="font-body text-sm font-medium text-secondary hover:text-primary transition-colors">Contact</a>
+    </nav>
+    <button class="bg-primary text-white px-5 py-2.5 font-body text-sm font-semibold rounded active:scale-95 transition-transform hover:bg-opacity-90">
+        Book Consultation
+    </button>
+</header>
+
+<main class="pt-20">
+    <section class="max-w-[1280px] mx-auto px-5 md:px-16 py-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="max-w-xl">
+            <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl text-primary font-bold leading-[1.1] tracking-tight mb-6">
+                Building Careers.<br>Strengthening Organizations.
+            </h2>
+            <p class="font-body text-lg text-secondary mb-8 leading-relaxed">
+                Credentis empowers students, professionals, institutions, and organizations through career advisory, admissions consulting, executive search, and talent solutions.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <button class="bg-primary text-white py-4 px-8 font-body text-sm font-bold rounded flex items-center justify-center gap-2 hover:bg-opacity-90 transition-all">
+                    Book Consultation
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </button>
+                <button class="border-[1.5px] border-primary text-primary py-4 px-8 font-body text-sm font-bold rounded hover:bg-primary hover:text-white transition-all">
+                    Hire Talent
+                </button>
+            </div>
+        </div>
+        <div class="rounded overflow-hidden shadow-[0px_4px_20px_rgba(10,25,47,0.04)] aspect-[4/3] border border-surface-container-high">
+            <img alt="Collaborative Corporate Setting" class="w-full h-full object-cover rounded" src="screen.png"/>
+        </div>
+    </section>
+
+    <section class="bg-primary text-white py-16">
+        <div class="max-w-[1280px] mx-auto px-5 md:px-16">
+            <span class="font-body text-xs font-semibold uppercase tracking-widest text-accent-gold block mb-4">Our Mission</span>
+            <p class="font-heading text-2xl md:text-3xl lg:text-4xl text-white leading-snug max-w-4xl">
+                Credentis bridges the gap between talent and opportunity. We help individuals make informed career decisions while enabling organizations to identify and hire high-impact professionals.
+            </p>
+        </div>
+    </section>
+
+    <section class="max-w-[1280px] mx-auto px-5 md:px-16 py-16">
+        <div class="mb-12">
+            <h3 class="font-heading text-3xl md:text-4xl text-primary font-bold">Specialized Solutions</h3>
+            <div class="h-[2px] w-12 bg-accent-gold mt-3"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="premium-card p-8 group">
+                <div class="flex justify-between items-start mb-6">
+                    <span class="material-symbols-outlined text-accent-gold text-4xl" style="font-variation-settings: 'FILL' 1;">school</span>
+                    <span class="material-symbols-outlined text-secondary group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">arrow_outward</span>
+                </div>
+                <h4 class="font-heading text-xl md:text-2xl text-primary font-bold mb-3">Career & Admission Advisory</h4>
+                <p class="font-body text-secondary leading-relaxed">Focus on MBA/PGDM Admissions, Executive Education, Profile Evaluation, SOP & Interview Prep.</p>
+                <a href="#" class="inline-block mt-4 font-body text-sm font-semibold text-accent-gold hover:underline">Read More</a>
+            </div>
+            <div class="premium-card p-8 group">
+                <div class="flex justify-between items-start mb-6">
+                    <span class="material-symbols-outlined text-accent-gold text-4xl" style="font-variation-settings: 'FILL' 1;">person_search</span>
+                    <span class="material-symbols-outlined text-secondary group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">arrow_outward</span>
+                </div>
+                <h4 class="font-heading text-xl md:text-2xl text-primary font-bold mb-3">Executive Search</h4>
+                <p class="font-body text-secondary leading-relaxed">Focus on Leadership Hiring, Mid-Senior Level Recruitment, CXO Search, Succession Planning.</p>
+                <a href="#" class="inline-block mt-4 font-body text-sm font-semibold text-accent-gold hover:underline">Read More</a>
+            </div>
+            <div class="premium-card p-8 group">
+                <div class="flex justify-between items-start mb-6">
+                    <span class="material-symbols-outlined text-accent-gold text-4xl" style="font-variation-settings: 'FILL' 1;">groups</span>
+                    <span class="material-symbols-outlined text-secondary group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">arrow_outward</span>
+                </div>
+                <h4 class="font-heading text-xl md:text-2xl text-primary font-bold mb-3">Talent Solutions</h4>
+                <p class="font-body text-secondary leading-relaxed">Recruitment, Employer Branding, Campus Hiring, Industry Connect.</p>
+                <a href="#" class="inline-block mt-4 font-body text-sm font-semibold text-accent-gold hover:underline">Read More</a>
+            </div>
+            <div class="premium-card p-8 group">
+                <div class="flex justify-between items-start mb-6">
+                    <span class="material-symbols-outlined text-accent-gold text-4xl" style="font-variation-settings: 'FILL' 1;">handshake</span>
+                    <span class="material-symbols-outlined text-secondary group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">arrow_outward</span>
+                </div>
+                <h4 class="font-heading text-xl md:text-2xl text-primary font-bold mb-3">Institutional Partnerships</h4>
+                <p class="font-body text-secondary leading-relaxed">Corporate Relations, Academic Collaborations, Industry Engagement.</p>
+                <a href="#" class="inline-block mt-4 font-body text-sm font-semibold text-accent-gold hover:underline">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-surface-container-low py-16 border-y border-surface-container-high">
+        <div class="max-w-[1280px] mx-auto px-5 md:px-16">
+            <h3 class="font-heading text-3xl text-primary font-bold text-center mb-12">Industries We Serve</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-white p-5 rounded border border-surface-container-high flex items-center gap-3 shadow-[0px_4px_20px_rgba(10,25,47,0.02)]">
+                    <span class="material-symbols-outlined text-accent-gold">factory</span>
+                    <span class="font-body text-sm font-semibold text-primary">Manufacturing</span>
+                </div>
+                <div class="bg-white p-5 rounded border border-surface-container-high flex items-center gap-3 shadow-[0px_4px_20px_rgba(10,25,47,0.02)]">
+                    <span class="material-symbols-outlined text-accent-gold">shopping_cart</span>
+                    <span class="font-body text-sm font-semibold text-primary">FMCG</span>
+                </div>
+                <div class="bg-white p-5 rounded border border-surface-container-high flex items-center gap-3 shadow-[0px_4px_20px_rgba(10,25,47,0.02)]">
+                    <span class="material-symbols-outlined text-accent-gold">precision_manufacturing</span>
+                    <span class="font-body text-sm font-semibold text-primary">Engineering</span>
+                </div>
+                <div class="bg-white p-5 rounded border border-surface-container-high flex items-center gap-3 shadow-[0px_4px_20px_rgba(10,25,47,0.02)]">
+                    <span class="material-symbols-outlined text-accent-gold">directions_car</span>
+                    <span class="font-body text-sm font-semibold text-primary">Automotive</span>
+                </div>
+                <div class="bg-white p-5 rounded border border-surface-container-high flex items-center gap-3 shadow-[0px_4px_20px_rgba(10,25,47,0.02)]">
+                    <span class="material-symbols-outlined text-accent-gold">history_edu</span>
+                    <span class="font-body text-sm font-semibold text-primary">Education</span>
+                </div>
+                <div class="bg-white p-5 rounded border border-surface-container-high flex items-center gap-3 shadow-[0px_4px_20px_rgba(10,25,47,0.02)]">
+                    <span class="material-symbols-outlined text-accent-gold">devices</span>
+                    <span class="font-body text-sm font-semibold text-primary">Technology</span>
+                </div>
+                <div class="bg-white p-5 rounded border border-surface-container-high flex items-center gap-3 shadow-[0px_4px_20px_rgba(10,25,47,0.02)]">
+                    <span class="material-symbols-outlined text-accent-gold">storefront</span>
+                    <span class="font-body text-sm font-semibold text-primary">Consumer</span>
+                </div>
+                <div class="bg-white p-5 rounded border border-surface-container-high flex items-center gap-3 shadow-[0px_4px_20px_rgba(10,25,47,0.02)]">
+                    <span class="material-symbols-outlined text-accent-gold">rocket_launch</span>
+                    <span class="font-body text-sm font-semibold text-primary">Startups</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-[1280px] mx-auto px-5 md:px-16 py-16 grid grid-cols-1 lg:grid-cols-3 gap-12">
+        <div>
+            <h3 class="font-heading text-3xl lg:text-4xl text-primary font-bold mb-4">Why Credentis</h3>
+            <p class="font-body text-secondary leading-relaxed">Built on professional transparency, intelligent matching, and absolute corporate integrity.</p>
+        </div>
+        <div class="lg:col-span-2 space-y-6">
+            <div class="flex gap-4 p-4 rounded hover:bg-surface-container-low transition-colors">
+                <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-accent-gold">verified</span>
+                </div>
+                <div>
+                    <h5 class="font-body font-bold text-primary text-base">Industry Expertise</h5>
+                    <p class="text-secondary text-sm mt-1">Deep vertical structural knowledge across eight major competitive global sectors.</p>
+                </div>
+            </div>
+            <div class="flex gap-4 p-4 rounded hover:bg-surface-container-low transition-colors">
+                <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-accent-gold">psychology</span>
+                </div>
+                <div>
+                    <h5 class="font-body font-bold text-primary text-base">Personalized Advisory</h5>
+                    <p class="text-secondary text-sm mt-1">Customized development strategies tailored for each executive profile and institution.</p>
+                </div>
+            </div>
+            <div class="flex gap-4 p-4 rounded hover:bg-surface-container-low transition-colors">
+                <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-accent-gold">search_check</span>
+                </div>
+                <div>
+                    <h5 class="font-body font-bold text-primary text-base">Quality-Driven Search</h5>
+                    <p class="text-secondary text-sm mt-1">Precision recruitment focusing directly on architectural alignment, culture-fit, and organizational impact.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-[1280px] mx-auto px-5 md:px-16 py-16 border-t border-surface-container-high">
+        <div class="max-w-xl mx-auto text-center mb-10">
+            <h3 class="font-heading text-3xl text-primary font-bold mb-3">Let's Build the Next Chapter Together</h3>
+            <p class="font-body text-secondary">Reach out to our experts for an absolute confidential discussion.</p>
+        </div>
+        
+        <form class="max-w-2xl mx-auto space-y-6 bg-surface-container-low p-8 rounded-lg border border-surface-container-high">
+            <div>
+                <label class="font-body text-xs font-semibold uppercase tracking-wider text-primary block mb-2">Full Name</label>
+                <input class="w-full bg-white border border-surface-container-high rounded p-3 focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-all placeholder-gray-400 font-body text-sm" placeholder="John Doe" type="text" required/>
+            </div>
+            <div>
+                <label class="font-body text-xs font-semibold uppercase tracking-wider text-primary block mb-2">Email Address</label>
+                <input class="w-full bg-white border border-surface-container-high rounded p-3 focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-all placeholder-gray-400 font-body text-sm" placeholder="john@example.com" type="email" required/>
+            </div>
+            <div>
+                <label class="font-body text-xs font-semibold uppercase tracking-wider text-primary block mb-2">I am interested in...</label>
+                <select class="w-full bg-white border border-surface-container-high rounded p-3 focus:ring-1 focus:ring-primary focus:border-primary outline-none font-body text-sm">
+                    <option>Career Advisory</option>
+                    <option>Executive Search</option>
+                    <option>Talent Solutions</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <div>
+                <label class="font-body text-xs font-semibold uppercase tracking-wider text-primary block mb-2">Message</label>
+                <textarea class="w-full bg-white border border-surface-container-high rounded p-3 focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-all placeholder-gray-400 font-body text-sm" placeholder="How can our Advisory assist you?" rows="4" required></textarea>
+            </div>
+            <button class="w-full bg-primary text-white py-4 rounded font-body text-sm font-bold tracking-wide hover:bg-opacity-95 transition-colors uppercase" type="submit">Send Message</button>
+        </form>
+    </section>
+</main>
+
+<footer class="bg-surface-container-low border-t border-surface-container-high py-12">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-16 grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        <div>
+            <div class="flex items-center gap-2 mb-4">
+                <span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+                <span class="font-heading text-xl font-bold text-primary">Credentis</span>
+            </div>
+            <p class="text-secondary font-body text-sm leading-relaxed">Empowering the leaders of tomorrow through intelligent talent solutions today.</p>
+        </div>
+        <div class="flex flex-col gap-2">
+            <span class="font-body text-xs font-bold text-primary uppercase tracking-wider mb-2">Services</span>
+            <a class="text-secondary text-sm hover:text-primary transition-colors" href="#">Career Advisory</a>
+            <a class="text-secondary text-sm hover:text-primary transition-colors" href="#">Executive Search</a>
+            <a class="text-secondary text-sm hover:text-primary transition-colors" href="#">Talent Solutions</a>
+        </div>
+        <div class="flex flex-col gap-2">
+            <span class="font-body text-xs font-bold text-primary uppercase tracking-wider mb-2">Connect</span>
+            <a class="text-secondary text-sm hover:text-primary transition-colors" href="#">LinkedIn</a>
+            <a class="text-secondary text-sm hover:text-primary transition-colors" href="#">Privacy Policy</a>
+            <a class="text-secondary text-sm hover:text-primary transition-colors" href="#">Terms of Use</a>
+        </div>
+    </div>
+    <div class="max-w-[1280px] mx-auto px-5 md:px-16 pt-8 mt-8 border-t border-surface-container-high">
+        <p class="text-xs text-secondary text-center">© 2026 Credentis Talent Advisory. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
